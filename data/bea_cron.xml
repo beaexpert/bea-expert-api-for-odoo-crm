@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="ir_cron_fetch_bea_messages" model="ir.cron">
+            <field name="name">beA.expert: Fetch Messages</field>
+            <field name="model_id" ref="model_bea_message"/>
+            <field name="state">code</field>
+            <field name="code">model.fetch_bea_messages()</field>
+            <field name="interval_number">1</field>
+            <field name="interval_type">hours</field>
+            <field name="numbercall">-1</field>
+            <field name="active" eval="True"/>
+        </record>
+    </data>
+</odoo>
